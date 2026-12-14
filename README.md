@@ -1,6 +1,6 @@
-# RAC-RS 2 v0.4.0 · ラチェット＆クランク2 ガガガ！銀河のコマンドーっす
+# RAC-RS 2 v0.4.1 · ラチェット＆クランク2 ガガガ！銀河のコマンドーっす
 
-[English](https://github.com/AsobiCodes/rac-rs2) · [最新版のダウンロード](https://github.com/AsobiCodes/rac-rs2-jp/releases/download/v0.4.0/rac-rs2-0.4.0.zip) · [更新履歴](CHANGELOG.md)
+[English](https://github.com/AsobiCodes/rac-rs2) · [最新版のダウンロード](https://github.com/AsobiCodes/rac-rs2-jp/releases/download/v0.4.1/rac-rs2-0.4.1.zip) · [更新履歴](CHANGELOG.md)
 
 『ラチェット＆クランク2 ガガガ！銀河のコマンドーっす』の非公式PC移植プロジェクトです。ゲーム本体のデータやディスクイメージは含まれていません。ご自身で所有するPS2ディスクから作成したISOファイルが必要です。
 
